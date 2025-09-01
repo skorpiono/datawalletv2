@@ -1,0 +1,12 @@
+{
+  "name": "contextghost-worker",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "publish": "wrangler publish"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2"
+  }
+}

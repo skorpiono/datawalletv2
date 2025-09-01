@@ -1,0 +1,21 @@
+name = "contextghost-worker"
+main = "src/index.ts"
+compatibility_date = "2024-05-01"
+
+# Configure default environment variables.  Secrets are provided via
+# `wrangler secret put` during setup.  You must set SUPABASE_URL and
+# TENANT_DEFAULT here.  ENABLED can be toggled to disable enrichment.
+[vars]
+SUPABASE_URL = "https://ayyifrpxlfluwrmgfpnh.supabase.co"
+TENANT_DEFAULT = "default"
+ENABLED = "true"
+TIMEOUT_MS = "1200"
+TOP_K = "8"
+MAX_CTX_TOKENS = "700"
+USE_SUPABASE = "true"
+
+# These keys are defined as secrets.  They should not be committed.
+# OPENAI_API_KEY and SUPABASE_SERVICE_KEY must be added via
+# `wrangler secret put`.
+
+logpush = true
